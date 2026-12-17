@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StealthBrowser v2.2.0-beta.1 — Offline-First Privacy Browser</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #09090b; color: #e4e4e7; line-height: 1.6; padding: 36px 18px 64px;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; }
+    header { margin-bottom: 32px; border-bottom: 1px solid #27272a; padding-bottom: 24px; }
+    .badge {
+      display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.5px;
+      color: #4ade80; background: #052e16; border: 1px solid #166534;
+      padding: 3px 10px; border-radius: 999px; margin-bottom: 12px;
+    }
+    h1 { font-size: 2rem; color: #f4f4f5; margin-bottom: 8px; }
+    .sub { color: #a1a1aa; font-size: 1.05rem; max-width: 720px; }
+    h2 { font-size: 1.25rem; color: #f4f4f5; margin: 32px 0 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+    .card {
+      background: #18181b; border: 1px solid #27272a; border-radius: 10px; padding: 18px;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .card h3 { color: #f4f4f5; font-size: 1.05rem; margin-bottom: 4px; }
+    .meta { color: #a1a1aa; font-size: 0.85rem; margin-bottom: 14px; }
+    .btn {
+      display: inline-block; text-align: center; text-decoration: none; font-weight: 600;
+      font-size: 0.92rem; padding: 10px 14px; border-radius: 6px;
+      background: #166534; color: #f0fdf4; border: 1px solid #22c55e; margin-bottom: 10px;
+    }
+    .btn:hover { background: #15803d; }
+    .btn-alt { background: #1e293b; border-color: #3b82f6; color: #eff6ff; }
+    .btn-alt:hover { background: #1e3a8a; }
+    .hash {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.72rem;
+      color: #93c5fd; word-break: break-all; background: #09090b;
+      padding: 6px 8px; border-radius: 4px; border: 1px solid #27272a;
+    }
+    .list { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+    .feat { background: #121215; border: 1px solid #27272a; border-radius: 8px; padding: 14px; }
+    .feat strong { color: #f4f4f5; display: block; margin-bottom: 4px; }
+    .feat span { color: #a1a1aa; font-size: 0.9rem; }
+    pre {
+      background: #121215; border: 1px solid #27272a; border-radius: 8px;
+      padding: 12px 14px; overflow-x: auto; font-size: 0.84rem; color: #d4d4d8; margin: 10px 0;
+    }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    .chip {
+      text-decoration: none; color: #e4e4e7; background: #18181b; border: 1px solid #3f3f46;
+      padding: 7px 12px; border-radius: 6px; font-size: 0.88rem;
+    }
+    .chip:hover { border-color: #22c55e; }
+    footer {
+      margin-top: 40px; padding-top: 18px; border-top: 1px solid #27272a;
+      color: #71717a; font-size: 0.85rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    }
+    footer a { color: #93c5fd; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge">FREE &bull; ZERO TELEMETRY &bull; v2.2.0-beta.1</div>
+      <h1>StealthBrowser</h1>
+      <p class="sub">
+        Offline-first, RAM-only desktop privacy browser for Windows and Linux with bundled Tor,
+        isolated container tabs, authenticated proxy rotation, and one-click Low / Medium / High privacy presets.
+      </p>
+    </header>
+
+    <h2>Download Release v2.2.0-beta.1</h2>
+    <div class="grid">
+      <div class="card">
+        <div>
+          <h3>Windows x64 Installer</h3>
+          <div class="meta">NSIS Setup &bull; 90 MB &bull; Includes bundled Tor 16.0.4</div>
+        </div>
+        <div>
+          <a class="btn" href="https://github.com/ainexususa/StealthBrowser/releases/download/v2.2.0-beta.1/StealthBrowser.Setup.2.2.0-beta.1.exe">Download Setup (.exe)</a>
+          <div class="hash">SHA-256: ab51d0fd7859bf159e69222edac9d4dee43cb9e327578b45101483b57b173ca6</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <h3>Windows x64 Portable</h3>
+          <div class="meta">Single-file portable &bull; 90 MB &bull; Includes bundled Tor 16.0.4</div>
+        </div>
+        <div>
+          <a class="btn" href="https://github.com/ainexususa/StealthBrowser/releases/download/v2.2.0-beta.1/StealthBrowser.2.2.0-beta.1.exe">Download Portable (.exe)</a>
+          <div class="hash">SHA-256: cf24ed560de5fade7bf469376edff0f452fea98ece01d67bc312874996b264ea</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <h3>Linux x64 AppImage</h3>
+          <div class="meta">Ubuntu / Debian / Arch / Fedora &bull; 116 MB</div>
+        </div>
+        <div>
+          <a class="btn btn-alt" href="https://github.com/ainexususa/StealthBrowser/releases/download/v2.2.0-beta.1/StealthBrowser-2.2.0-beta.1.AppImage">Download AppImage</a>
+          <div class="hash">SHA-256: 780c4e0dea65af9cc494e6ec6025d45b7308d9d16d7924ce9fb29dd2d1dcaf61</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="links">
+      <a class="chip" href="https://github.com/ainexususa/StealthBrowser/releases/download/v2.2.0-beta.1/SHA256SUMS.txt">Download SHA256SUMS.txt</a>
+      <a class="chip" href="https://github.com/ainexususa/StealthBrowser/releases/tag/v2.2.0-beta.1">View GitHub Release</a>
+      <a class="chip" href="https://github.com/ainexususa/StealthBrowser">View Repository</a>
+    </div>
+
+    <h2>Built-In Privacy &amp; OPSEC Toolkit</h2>
+    <div class="list">
+      <div class="feat"><strong>Low / Medium / High Presets</strong><span>Switch instantly between everyday compatibility, balanced stealth, and strict lockdown with live hover explanations on every button.</span></div>
+      <div class="feat"><strong>One-Click Tor &amp; Rotate IP</strong><span>Bundled Tor 16.0.4 engine on Windows and local daemon support on Linux with <code>.onion</code> routing and ControlPort 9051 circuit switching.</span></div>
+      <div class="feat"><strong>Isolated Container Tabs (+&#x1F512;)</strong><span>Give any tab its own cookies, proxy IP, and hardware fingerprint.</span></div>
+      <div class="feat"><strong>Anti-Fingerprinting &amp; Box Mode</strong><span>Canvas, Audio, WebGL GPU, CPU/RAM, and Timezone spoofing plus viewport letterboxing and WebRTC leak blocking.</span></div>
+      <div class="feat"><strong>Offline Ad &amp; Tracker Shield</strong><span>Blocks trackers, miners, and tracking parameters locally with zero remote filter requests.</span></div>
+      <div class="feat"><strong>Vault, vCam &amp; Panic Wipe</strong><span>EXIF upload scrubbing, virtual camera photo/video feed, PIN/Duress encrypted vault, and instant wipe (<code>Ctrl+Shift+X</code>).</span></div>
+    </div>
+
+    <h2>Verify Download Integrity</h2>
+    <pre>Windows (PowerShell):
+Get-FileHash ".\StealthBrowser Setup 2.2.0-beta.1.exe" -Algorithm SHA256
+
+Linux (Terminal):
+sha256sum -c SHA256SUMS.txt
+chmod +x StealthBrowser-2.2.0-beta.1.AppImage &amp;&amp; ./StealthBrowser-2.2.0-beta.1.AppImage</pre>
+    <p class="meta">Windows SmartScreen tip: unsigned indie releases may show a prompt. Match the SHA-256 hash above, then select <strong>More info &rarr; Run anyway</strong>.</p>
+
+    <h2>Optional Privacy Partners</h2>
+    <p class="meta">StealthBrowser is free with zero ads or tracking. Supporting partners below helps fund ongoing development:</p>
+    <div class="links">
+      <a class="chip" href="https://www.webshare.io/?referral_code=7qbd8nptkkty" rel="noopener noreferrer">Webshare Proxies</a>
+      <a class="chip" href="https://go.nordvpn.net/aff_c?offer_id=15&amp;aff_id=163577&amp;url_id=902" rel="noopener noreferrer">NordVPN</a>
+      <a class="chip" href="https://go.nordpass.io/aff_c?offer_id=488&amp;aff_id=163577&amp;url_id=9356" rel="noopener noreferrer">NordPass</a>
+      <a class="chip" href="https://proton.me/mail" rel="noopener noreferrer">Proton Mail</a>
+    </div>
+
+    <footer>
+      <span>AI Nexus USA &bull; StealthBrowser v2.2.0-beta.1</span>
+      <a href="https://github.com/ainexususa/StealthBrowser/releases/tag/v2.2.0-beta.1">GitHub Releases</a>
+    </footer>
+  </div>
+</body>
+</html>
