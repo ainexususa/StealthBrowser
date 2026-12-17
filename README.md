@@ -6,10 +6,10 @@ A free, offline-first, RAM-only desktop privacy browser for **Windows** and **Li
 
 | Platform | Package | Download | SHA-256 |
 | :--- | :--- | :--- | :--- |
-| **Windows x64** | NSIS Installer (90 MB, bundled Tor) | [StealthBrowser Setup 2.2.0-beta.1.exe](https://github.com/ainexususa/StealthBrowser/releases/tag/v2.2.0-beta.1) | `ab51d0fd7859bf159e69222edac9d4dee43cb9e327578b45101483b57b173ca6` |
-| **Windows x64** | Portable (90 MB, bundled Tor) | [StealthBrowser 2.2.0-beta.1.exe](https://github.com/ainexususa/StealthBrowser/releases/tag/v2.2.0-beta.1) | `cf24ed560de5fade7bf469376edff0f452fea98ece01d67bc312874996b264ea` |
-| **Linux x64** | AppImage (116 MB) | [StealthBrowser-2.2.0-beta.1.AppImage](https://github.com/ainexususa/StealthBrowser/releases/tag/v2.2.0-beta.1) | `780c4e0dea65af9cc494e6ec6025d45b7308d9d16d7924ce9fb29dd2d1dcaf61` |
-| **All** | Checksum file | [SHA256SUMS.txt](https://github.com/ainexususa/StealthBrowser/releases/tag/v2.2.0-beta.1) | Verify locally |
+| **Windows x64** | NSIS Installer (90 MB, bundled Tor) | [StealthBrowser Setup 2.2.0-beta.1.exe](https://github.com/ainexususa/StealthBrowser/releases/download/v2.2.0-beta.1/StealthBrowser.Setup.2.2.0-beta.1.exe) | `ab51d0fd7859bf159e69222edac9d4dee43cb9e327578b45101483b57b173ca6` |
+| **Windows x64** | Portable (90 MB, bundled Tor) | [StealthBrowser 2.2.0-beta.1.exe](https://github.com/ainexususa/StealthBrowser/releases/download/v2.2.0-beta.1/StealthBrowser.2.2.0-beta.1.exe) | `cf24ed560de5fade7bf469376edff0f452fea98ece01d67bc312874996b264ea` |
+| **Linux x64** | AppImage (116 MB) | [StealthBrowser-2.2.0-beta.1.AppImage](https://github.com/ainexususa/StealthBrowser/releases/download/v2.2.0-beta.1/StealthBrowser-2.2.0-beta.1.AppImage) | `780c4e0dea65af9cc494e6ec6025d45b7308d9d16d7924ce9fb29dd2d1dcaf61` |
+| **All** | Checksum file | [SHA256SUMS.txt](https://github.com/ainexususa/StealthBrowser/releases/download/v2.2.0-beta.1/SHA256SUMS.txt) | Verify locally |
 
 All releases are published on the [GitHub Releases page](https://github.com/ainexususa/StealthBrowser/releases/tag/v2.2.0-beta.1).
 
